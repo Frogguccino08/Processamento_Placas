@@ -1,0 +1,75 @@
+RESULTADOS DO OCR - EASYOCR
+
+Imagem: 1.JPG
+Placa detectada: 2
+Resultado EasyOCR: IFA1T95
+-----------------------------------
+Imagem: 2.JPG
+Placa detectada: 1
+Resultado EasyOCR: EEVID
+-----------------------------------
+Imagem: 3.JPG
+Placa detectada: 2
+Resultado EasyOCR: 
+-----------------------------------
+Imagem: 4.JPG
+Placa: Não detectada
+
+Imagem: 5.JPG
+Placa: Não detectada
+
+Imagem: 6.JPG
+Placa detectada: 1
+Resultado EasyOCR: 3
+-----------------------------------
+Imagem: 8.JPG
+Placa detectada: 1
+Resultado EasyOCR: XV6729
+-----------------------------------
+Imagem: 9.JPG
+Placa: Não detectada
+
+Imagem: 10.JPG
+Placa detectada: 1
+Resultado EasyOCR: PDU7822
+-----------------------------------
+Imagem: 11.JPG
+Placa detectada: 1
+Resultado EasyOCR: ML3U98
+-----------------------------------
+Imagem: 12.JPG
+Placa detectada: 1
+Resultado EasyOCR: JET788
+-----------------------------------
+Imagem: 13.JPG
+Placa detectada: 1
+Resultado EasyOCR: ABP8082
+-----------------------------------
+Imagem: 15.JPG
+Placa detectada: 1
+Resultado EasyOCR: THY7E19
+-----------------------------------
+Imagem: 15.JPG
+Placa detectada: 4
+Resultado EasyOCR: 
+-----------------------------------
+Imagem: 16.JPG
+Placa detectada: 1
+Resultado EasyOCR: 
+-----------------------------------
+Imagem: 17.JPG
+Placa detectada: 1
+Resultado EasyOCR: NZ3M77
+-----------------------------------
+Imagem: 18.JPG
+Placa detectada: 2
+Resultado EasyOCR: XDASE5D
+-----------------------------------
+Imagem: 19.JPG
+Placa detectada: 1
+Resultado EasyOCR: ESI193
+-----------------------------------
+Imagem: 19.JPG
+Placa detectada: 2
+Resultado EasyOCR: MARCH
+-----------------------------------

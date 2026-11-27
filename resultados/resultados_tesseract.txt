@@ -1,0 +1,75 @@
+RESULTADOS DO OCR - TESSERACT
+
+Imagem: 1.JPG
+Placa detectada: 2
+Resultado Tesseract: 
+-----------------------------------
+Imagem: 2.JPG
+Placa detectada: 1
+Resultado Tesseract: 4NEV73
+-----------------------------------
+Imagem: 3.JPG
+Placa detectada: 2
+Resultado Tesseract: PLYZ7IZ
+-----------------------------------
+Imagem: 4.JPG
+Placa: Não detectada
+
+Imagem: 5.JPG
+Placa: Não detectada
+
+Imagem: 6.JPG
+Placa detectada: 1
+Resultado Tesseract: 
+-----------------------------------
+Imagem: 8.JPG
+Placa detectada: 1
+Resultado Tesseract: 
+-----------------------------------
+Imagem: 9.JPG
+Placa: Não detectada
+
+Imagem: 10.JPG
+Placa detectada: 1
+Resultado Tesseract: 
+-----------------------------------
+Imagem: 11.JPG
+Placa detectada: 1
+Resultado Tesseract: 
+-----------------------------------
+Imagem: 12.JPG
+Placa detectada: 1
+Resultado Tesseract: 
+-----------------------------------
+Imagem: 13.JPG
+Placa detectada: 1
+Resultado Tesseract: 
+-----------------------------------
+Imagem: 15.JPG
+Placa detectada: 1
+Resultado Tesseract: THY7E19
+-----------------------------------
+Imagem: 15.JPG
+Placa detectada: 4
+Resultado Tesseract: 4
+-----------------------------------
+Imagem: 16.JPG
+Placa detectada: 1
+Resultado Tesseract: LUHK5055
+-----------------------------------
+Imagem: 17.JPG
+Placa detectada: 1
+Resultado Tesseract: 
+-----------------------------------
+Imagem: 18.JPG
+Placa detectada: 2
+Resultado Tesseract: YE
+-----------------------------------
+Imagem: 19.JPG
+Placa detectada: 1
+Resultado Tesseract: G73
+-----------------------------------
+Imagem: 19.JPG
+Placa detectada: 2
+Resultado Tesseract: RIAD
+-----------------------------------
